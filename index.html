@@ -8,41 +8,133 @@
   <meta property="og:description" content="Explore Hemi Bitcoin, SignalDeck, StreamLake, and the Market Intelligence Pipeline.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hanshalili.github.io/">
-  <meta name="theme-color" content="#fafaf7">
+  <meta name="theme-color" content="#060807">
   <title>Hans Halili | Full-stack and AI projects</title>
   <link rel="canonical" href="https://hanshalili.github.io/">
   <link rel="icon" type="image/svg+xml" href="hemi.svg">
-  <link rel="stylesheet" href="styles.css">
   <script src="terrain.js" defer></script>
-  <script src="art.js" defer></script>
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+:root{color-scheme:dark;--line:#242825;--accent:#78e59b}
+body{margin:0;background:#060807;color:#f3f6f4;font:15px/1.5 system-ui,sans-serif}
+main{max-width:1240px;margin:0 auto;padding:64px 4%;display:grid;grid-template-columns:205px minmax(0,1fr);gap:6%}
+a,button,summary{cursor:pointer;text-decoration:none;color:inherit;font:inherit}
+button{background:none;border:0;padding:0}
+a:hover,button:hover,summary:hover,.accent{color:var(--accent)}
+.avatar{width:88%;aspect-ratio:1;border-radius:50%;background:linear-gradient(150deg,#254732,#101712);display:grid;place-items:center;position:relative;overflow:hidden;font-weight:750;font-size:48px;border:2px solid var(--line)}
+.avatar img{position:absolute;width:100%;height:100%;object-fit:cover}
+strong{display:block;font-size:25px;letter-spacing:-.8px;margin-top:18px}
+.handle{color:#99a19b;font-size:17px}
+nav{display:flex;flex-direction:column;gap:10px;margin-top:26px}
+nav a{background:#181b19;border:1px solid #303631;border-radius:8px;text-align:center;padding:9px;font-size:14px;font-weight:600}
+nav a+a{background:transparent}
+header,.type,footer,.tags,.filters{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:26px}
+h1,h2{margin:0;letter-spacing:-.035em}
+h1{font-size:30px;display:flex;align-items:center;gap:12px}
+small{font:14px monospace;color:#bac3bd;background:#191d1a;border-radius:7px;padding:4px 8px}
+.filters{gap:3px}
+.filters button{font-size:13px;color:#b3bcb6;padding:7px 11px;border-radius:7px}
+.filters button[aria-pressed=true]{color:#98f2af;background:#11281a}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
+article,dialog{background:#0e110f;border:1px solid var(--line);border-radius:14px;padding:24px;position:relative}
+article:not([hidden]){display:flex;flex-direction:column}.tags{margin-top:auto}article:hover{border-color:#41574a}
+.type{font:11px ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.2px;color:#b6c2ba}
+.type svg{color:var(--accent)}
+.art{position:absolute;right:22px;top:17px;width:98px}
+.art rect{width:6px;height:6px;rx:1.2px}
+h2{font-size:clamp(19px,1.75vw,24px);margin-top:28px;line-height:1.2}
+p{color:#adb6b0;font-size:14px;margin:10px 0 17px;line-height:1.6}
+.tags{gap:6px}
+.tags span{font:12px monospace;padding:5px 8px;border-radius:6px;background:#191d1a;color:#c5cec7}
+footer{border-top:1px solid var(--line);padding-top:15px;margin-top:20px;font-size:13px;font-weight:600;gap:18px}
+details{font-size:12px;color:#adb6b0}
+summary{position:absolute;right:24px;bottom:25px}
+details p{margin-bottom:0;padding-bottom:28px}article:has(details[open]){align-self:start}
+dialog{width:min(680px,95%);color:inherit}
+dialog::backdrop{background:#000c}
+figure{margin:15px 0 0}
+canvas{width:100%;background:white;border-radius:8px}
+figure summary{position:static;font-size:15px;margin-top:12px}
+figure button,figure a{margin-right:16px;color:var(--accent)}
+input{accent-color:var(--accent);vertical-align:middle}
+@media(min-width:1100px){article>p{min-height:3.2em}}
+@media(max-width:1000px){main{display:block;padding:28px 4%}aside{display:flex;align-items:center;gap:16px;margin-bottom:32px}.avatar{width:74px;font-size:24px}strong,nav{margin:0}nav{margin-left:auto;flex-direction:row}nav a{padding:7px 14px}}
+@media(max-width:760px){.grid{grid-template-columns:1fr}article{padding:20px}summary{right:20px;bottom:21px}header{margin-bottom:16px}aside{flex-wrap:wrap;gap:12px;margin-bottom:22px}strong{font-size:21px}.avatar{width:56px}.handle{font-size:14px}nav{gap:5px}nav a{font-size:12px;padding:6px}h1{font-size:25px}.filters button{padding:7px;font-size:12px}.art{width:78px;right:18px}}
+@media(max-width:360px){article{padding:15px}article summary{right:15px;bottom:16px}.art{width:62px}.type{font-size:10px}}@media(max-width:410px){footer{gap:10px;font-size:12px}summary{font-size:11px}nav{margin:0}.tags span{font-size:11px}}
+</style>
 </head>
-<body id="top">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="shell site-header">
-    <a class="wordmark" href="#top" aria-label="Hans Halili home">
-      <svg viewBox="0 0 48 32" width="38" height="25" fill="currentColor" aria-hidden="true"><path d="M0 31V1h8v11h7V1h8v30h-8V20H8v11zm25 0V1h8v11h7V1h8v30h-8V20h-7v11z"/></svg>
-      <span>Hans Halili</span>
-    </a>
-    <nav aria-label="Main navigation">
-      <a href="#projects">Projects</a>
-      <a href="#about">About</a>
-      <a href="https://github.com/hanshalili">GitHub</a>
-      <a href="https://www.linkedin.com/in/hanshalili/">LinkedIn</a>
-    </nav>
-  </header>
-
-  <main class="shell" id="main" tabindex="-1">
-    <section class="hero" aria-labelledby="page-title">
-      <div class="intro">
-        <p class="overline">Full-stack and AI projects</p>
-        <h1 id="page-title">Hans Halili<span>.</span></h1>
-        <p class="intro-copy">I build web applications for exploring markets, tracking activity, and making sense of live data.</p>
-        <div class="actions">
-          <a class="solid" href="#projects">Explore projects</a>
-          <a class="plain-link" href="https://www.linkedin.com/in/hanshalili/">Get in touch</a>
-        </div>
-      </div>
-      <figure class="terrain">
+<body>
+<main>
+<aside>
+  <div class="avatar" aria-hidden="true">HH<img src="https://avatars.githubusercontent.com/u/155017632?v=4" alt="" onerror="this.remove()"></div>
+  <div><strong>Hans Halili</strong><a class="handle" href="https://github.com/hanshalili">@hanshalili</a></div>
+  <nav><a href="https://github.com/hanshalili">GitHub <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><a href="https://www.linkedin.com/in/hanshalili/">LinkedIn <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></nav>
+</aside>
+<section id="projects">
+<header><h1>Projects <small aria-live="polite">6</small></h1>
+<div class="filters" role="group" aria-label="Filter projects" hidden><button aria-pressed="true">All</button><button aria-pressed="false">Applications</button><button aria-pressed="false">Applied AI</button><button aria-pressed="false">Data systems</button></div></header>
+<div class="grid">
+<article data-category="Applications">
+  <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="2343235435657678"></svg></div>
+  <div class="type"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 17l6-6 4 4 8-10m-6 0h6v6"/></svg>Applications</div>
+  <h2><a href="https://github.com/hanshalili/hemi-bitcoin">Hemi Bitcoin</a></h2>
+  <p>Compare Bitcoin forecasts with actual exchange prices across four time horizons.</p>
+  <div class="tags"><span>JavaScript</span><span>Node.js</span><span>Docker</span></div>
+  <footer><a href="https://github.com/hanshalili/hemi-bitcoin" aria-label="Hemi Bitcoin source on GitHub">Source <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="accent" href="https://hemi.go.altare.global/">Dashboard <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></footer>
+  <details><summary>Design notes</summary><p>Live forecasts adapt to fresh exchange data. Each issued forecast is saved separately so it can be scored against the actual outcome as candles close.</p></details>
+</article>
+<article data-category="Applied AI">
+  <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="1232536852364321"></svg></div>
+  <div class="type"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2l2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6Z"/></svg>Applied AI</div>
+  <h2><a href="https://github.com/hanshalili/SignalDeck">SignalDeck</a></h2>
+  <p>Explore market data with a research agent that uses tools and returns structured analysis.</p>
+  <div class="tags"><span>Python</span><span>LangChain</span><span>Streamlit</span></div>
+  <footer><a href="https://github.com/hanshalili/SignalDeck" aria-label="SignalDeck source on GitHub">Source <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></footer>
+  <details><summary>Design notes</summary><p>Raw market data is archived before dbt builds tables for analysis. Structured LLM responses let the dashboard validate the output fields before displaying them.</p></details>
+</article>
+<article data-category="Data systems">
+  <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="6665544332223344"></svg></div>
+  <div class="type"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M2 8l10-5 10 5-10 5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></svg>Data systems</div>
+  <h2><a href="https://github.com/hanshalili/StreamLake">StreamLake</a></h2>
+  <p>Stream retail orders, payments and shipments into Iceberg tables for SQL analysis.</p>
+  <div class="tags"><span>Kafka</span><span>Flink</span><span>Iceberg</span><span>AWS</span></div>
+  <footer><a href="https://github.com/hanshalili/StreamLake" aria-label="StreamLake source on GitHub">Source <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></footer>
+  <details><summary>Design notes</summary><p>Flink uses event times and watermarks to group records into windows. Raw events, cleaned records, and aggregates are stored in separate tables on S3 for analysis with Athena.</p></details>
+</article>
+<article data-category="Data systems">
+  <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="2222444466668888"></svg></div>
+  <div class="type"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 3h6v6H3zm12 12h6v6h-6zM9 6h9v9M6 9v9h9"/></svg>Data systems</div>
+  <h2><a href="https://github.com/hanshalili/Market-Intelligence-Data-Pipeline">Market Intelligence Pipeline</a></h2>
+  <p>Track Apple and Tesla against the S&P 500 ETF SPY with daily data and rolling metrics.</p>
+  <div class="tags"><span>Airflow</span><span>BigQuery</span><span>dbt</span><span>Plotly</span></div>
+  <footer><a href="https://github.com/hanshalili/Market-Intelligence-Data-Pipeline" aria-label="Market Intelligence Pipeline source on GitHub">Source <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></footer>
+  <details><summary>Design notes</summary><p>The pipeline archives API responses and uses SQL windows over trading days to calculate rolling comparisons.</p></details>
+</article>
+<article data-category="Applications">
+  <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="3546342346476857"></svg></div>
+  <div class="type"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M4 20v-7m8 7V4m8 16V9"/></svg>Applications</div>
+  <h2><a href="https://github.com/hanshalili/MarketIntel">MarketIntel</a></h2>
+  <p>Compare four tech stocks with VOO using cumulative returns and daily price charts.</p>
+  <div class="tags"><span>Python</span><span>BigQuery</span><span>Chart.js</span></div>
+  <footer><a href="https://github.com/hanshalili/MarketIntel" aria-label="MarketIntel source on GitHub">Source <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></footer>
+  
+</article>
+<article data-category="Applications">
+  <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="1235654345786431"></svg></div>
+  <div class="type"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M2 20l8-16 5 10 3-5 5 11ZM7 10l3 2 3-2"/></svg>Applications</div>
+  <h2><a href="https://github.com/hanshalili/hanshalili.github.io/blob/main/terrain.js">Terrain Lab</a></h2>
+  <p>Adjust the water level on a simulated landscape and export its elevation grid.</p>
+  <div class="tags"><span>JavaScript</span><span>Canvas</span><span>CSV</span></div>
+  <footer><a href="https://github.com/hanshalili/hanshalili.github.io/blob/main/terrain.js" aria-label="Terrain Lab source on GitHub">Source <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><button class="accent" id="launch">Open lab <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button></footer>
+  
+</article>
+</div>
+</section>
+</main>
+<dialog aria-label="Terrain Lab">
+<header><h2 style="margin:0">Terrain Lab</h2><form method="dialog"><button>Close</button></form></header>
+<figure class="terrain">
         <canvas id="terrain-map" width="1200" height="730" role="img" aria-label="Wireframe mountain range at the selected water level">A wireframe surface of simulated hills and valleys.</canvas>
         <figcaption>
           <div class="terrain-controls" hidden>
@@ -53,7 +145,7 @@
               <span id="water-coverage"></span>
             </output>
           </div>
-          <details>
+          <details open>
             <summary>Terrain Lab · How it works</summary>
             <p>The slider changes the waterline over a simulated landscape. A grid of height samples estimates how much of the surface falls below that level, including isolated valleys.</p>
             <div class="actions terrain-tools" hidden>
@@ -64,107 +156,33 @@
           </details>
         </figcaption>
       </figure>
-    </section>
-
-    <section id="projects" aria-labelledby="projects-title">
-      <div class="section-heading">
-        <h2 id="projects-title">Selected projects</h2>
-        <p class="overline">Applications / AI / Data</p>
-      </div>
-      <article class="project" aria-labelledby="hemi-title">
-        <div class="art hemi-art" aria-hidden="true">
-          <img src="hemi.svg" width="74" height="74" alt="">
-        </div>
-        <div class="project-copy">
-          <h3 id="hemi-title">Hemi Bitcoin</h3>
-          <p>Follow live Bitcoin prices and chart-based forecasts, then compare each saved path with actual exchange closes.</p>
-          <p class="stack">JavaScript · Node.js · Docker</p>
-          <details>
-            <summary>Design decisions</summary>
-            <p>Live forecasts adapt to fresh exchange data. Each issued forecast is saved separately so it can be scored against the actual outcome as candles close.</p>
-          </details>
-        </div>
-        <div class="project-links">
-          <a href="https://hemi.go.altare.global/">Open dashboard</a>
-          <a href="https://github.com/hanshalili/hemi-bitcoin" aria-label="View Hemi Bitcoin source on GitHub">View on GitHub</a>
-        </div>
-      </article>
-      <article class="project" aria-labelledby="signaldeck-title">
-        <canvas class="art art-signal" width="660" height="400" aria-hidden="true"></canvas>
-        <div class="project-copy">
-          <h3 id="signaldeck-title">SignalDeck</h3>
-          <p>Market research dashboard with structured LLM analysis, a tool-using research agent, and interactive charts.</p>
-          <p class="stack">Python · Streamlit · BigQuery · LangChain</p>
-          <details>
-            <summary>Design decisions</summary>
-            <p>Raw market data is archived before dbt builds tables for analysis. Structured LLM responses let the dashboard validate the output fields before displaying them.</p>
-          </details>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/hanshalili/SignalDeck" aria-label="View SignalDeck source on GitHub">View on GitHub</a>
-        </div>
-      </article>
-      <article class="project" aria-labelledby="streamlake-title">
-        <canvas class="art art-stream" width="660" height="400" aria-hidden="true"></canvas>
-        <div class="project-copy">
-          <h3 id="streamlake-title">StreamLake</h3>
-          <p>Streaming retail analytics pipeline that processes order, payment, and shipment events into queryable Iceberg tables.</p>
-          <p class="stack">Python · Kafka · Flink · Iceberg · AWS</p>
-          <details>
-            <summary>Design decisions</summary>
-            <p>Flink uses event times and watermarks to group records into windows. Raw events, cleaned records, and aggregates are stored in separate tables on S3 for analysis with Athena.</p>
-          </details>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/hanshalili/StreamLake" aria-label="View StreamLake source on GitHub">View on GitHub</a>
-        </div>
-      </article>
-      <article class="project" aria-labelledby="market-title">
-        <canvas class="art art-market" width="660" height="400" aria-hidden="true"></canvas>
-        <div class="project-copy">
-          <h3 id="market-title">Market Intelligence Pipeline</h3>
-          <p>Daily market data orchestrated with Airflow, modeled with dbt and BigQuery, and visualized in Plotly.</p>
-          <p class="stack">Python · Airflow · BigQuery · dbt · Plotly</p>
-          <details>
-            <summary>Design decisions</summary>
-            <p>The pipeline archives API responses and uses SQL windows over trading days to calculate rolling comparisons.</p>
-          </details>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/hanshalili/Market-Intelligence-Data-Pipeline" aria-label="View Market Intelligence Pipeline source on GitHub">View on GitHub</a>
-        </div>
-      </article>
-    </section>
-
-    <section class="about" id="about" aria-labelledby="about-title">
-      <h2 id="about-title">About me</h2>
-      <div>
-        <p>My recent work spans live forecast tracking, AI-assisted market research, and streaming retail analytics.</p>
-        <dl>
-          <div>
-            <dt>Applications</dt>
-            <dd>JavaScript, Node.js, Python, Streamlit</dd>
-          </div>
-          <div>
-            <dt>Data systems</dt>
-            <dd>BigQuery, dbt, Kafka, Flink, Iceberg</dd>
-          </div>
-          <div>
-            <dt>Infrastructure</dt>
-            <dd>Docker, GitHub Actions, AWS</dd>
-          </div>
-        </dl>
-      </div>
-    </section>
-  </main>
-
-  <footer class="shell site-footer">
-    <strong>Hans Halili</strong>
-    <nav aria-label="Profile links">
-      <a href="https://www.linkedin.com/in/hanshalili/">LinkedIn</a>
-      <a href="https://github.com/hanshalili">GitHub</a>
-      <a href="#top">Back to top</a>
-    </nav>
-  </footer>
+</dialog>
+<script>
+const filters = document.querySelector('.filters');
+filters.hidden = false;
+const cards = [...document.querySelectorAll('article')];
+filters.addEventListener('click', event => {
+  const selected = event.target.closest('button');
+  if (!selected) return;
+  for (const button of filters.children) button.setAttribute('aria-pressed', button === selected);
+  for (const card of cards) card.hidden = selected.textContent !== 'All' && selected.textContent !== card.dataset.category;
+  document.querySelector('small').textContent = cards.filter(card => !card.hidden).length;
+});
+if (location.hash === '#terrain') document.querySelector('dialog').showModal();
+document.querySelector('#launch').onclick = () => document.querySelector('dialog').showModal();
+// Decorative tile patterns, independent of GitHub activity.
+for (const svg of document.querySelectorAll('[data-heights]')) {
+  [...svg.dataset.heights].forEach((height,x) => {
+    for (let y=0;y<8;y++) {
+      const depth = Number(height)+y-8;
+      const tile = document.createElementNS(svg.namespaceURI,'rect');
+      tile.setAttribute('x',x*8);
+      tile.setAttribute('y',y*8);
+      tile.setAttribute('fill', depth<0?'#19221e':depth===0?'#70e697':depth===1?'#32a65d':depth<=3?'#18623a':'#103821');
+      svg.append(tile);
+    }
+  });
+}
+</script>
 </body>
 </html>
