@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Hans Halili's portfolio of full-stack, applied AI, and data engineering projects.">
   <meta property="og:title" content="Hans Halili | Full-stack and AI projects">
-  <meta property="og:description" content="Explore Hemi Bitcoin, SignalDeck, StreamLake, and the Market Intelligence Pipeline.">
+  <meta property="og:description" content="Explore Home Improvement Depot, StreamLake, Hemi Bitcoin, and SignalDeck.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hanshalili.github.io/">
   <meta name="theme-color" content="#060807">
@@ -77,6 +77,24 @@ input{accent-color:var(--accent);vertical-align:middle}
 <div class="filters" role="group" aria-label="Filter projects" hidden><button aria-pressed="true">All</button><button aria-pressed="false">Applications</button><button aria-pressed="false">Applied AI</button><button aria-pressed="false">Data systems</button></div></header>
 <div class="grid">
 <article data-category="Applications">
+  <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="1123344556677888"></svg></div>
+  <div class="type"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 10l9-7 9 7v11H3ZM9 21v-7h6v7"/></svg>Applications</div>
+  <h2><a href="https://github.com/hanshalili/home-improvement-depot">Home Improvement Depot</a></h2>
+  <p>A live showroom website with 128 products, quote requests and a store dashboard.</p>
+  <div class="tags"><span>TypeScript</span><span>Next.js</span><span>Cloudflare</span></div>
+  <footer><a href="https://github.com/hanshalili/home-improvement-depot" aria-label="Home Improvement Depot source on GitHub">Source <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="accent" href="https://thehomeimprovementdepot.com">Live site <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></footer>
+  <details><summary>Design notes</summary><p>Customers send a cart as a quote request. The site encrypts their details, saves the request and emails the store, which follows up from its dashboard.</p></details>
+</article>
+<article data-category="Data systems">
+  <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="6665544332223344"></svg></div>
+  <div class="type"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M2 8l10-5 10 5-10 5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></svg>Data systems</div>
+  <h2><a href="https://github.com/hanshalili/StreamLake">StreamLake</a></h2>
+  <p>Stream simulated retail orders, payments and shipments into Iceberg tables for SQL analysis.</p>
+  <div class="tags"><span>Kafka</span><span>Flink</span><span>Iceberg</span><span>AWS</span></div>
+  <footer><a href="https://github.com/hanshalili/StreamLake" aria-label="StreamLake source on GitHub">Source <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></footer>
+  <details><summary>Design notes</summary><p>Flink uses event times and watermarks to group records into windows. Raw events, cleaned records, and aggregates are stored in separate tables on S3 for analysis with Athena.</p></details>
+</article>
+<article data-category="Applications">
   <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="2343235435657678"></svg></div>
   <div class="type"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 17l6-6 4 4 8-10m-6 0h6v6"/></svg>Applications</div>
   <h2><a href="https://github.com/hanshalili/hemi-bitcoin">Hemi Bitcoin</a></h2>
@@ -93,24 +111,6 @@ input{accent-color:var(--accent);vertical-align:middle}
   <div class="tags"><span>Python</span><span>LangChain</span><span>Streamlit</span></div>
   <footer><a href="https://github.com/hanshalili/SignalDeck" aria-label="SignalDeck source on GitHub">Source <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></footer>
   <details><summary>Design notes</summary><p>Raw market data is archived before dbt builds tables for analysis. Structured LLM responses let the dashboard validate the output fields before displaying them.</p></details>
-</article>
-<article data-category="Data systems">
-  <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="6665544332223344"></svg></div>
-  <div class="type"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M2 8l10-5 10 5-10 5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></svg>Data systems</div>
-  <h2><a href="https://github.com/hanshalili/StreamLake">StreamLake</a></h2>
-  <p>Stream retail orders, payments and shipments into Iceberg tables for SQL analysis.</p>
-  <div class="tags"><span>Kafka</span><span>Flink</span><span>Iceberg</span><span>AWS</span></div>
-  <footer><a href="https://github.com/hanshalili/StreamLake" aria-label="StreamLake source on GitHub">Source <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></footer>
-  <details><summary>Design notes</summary><p>Flink uses event times and watermarks to group records into windows. Raw events, cleaned records, and aggregates are stored in separate tables on S3 for analysis with Athena.</p></details>
-</article>
-<article data-category="Data systems">
-  <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="2222444466668888"></svg></div>
-  <div class="type"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 3h6v6H3zm12 12h6v6h-6zM9 6h9v9M6 9v9h9"/></svg>Data systems</div>
-  <h2><a href="https://github.com/hanshalili/Market-Intelligence-Data-Pipeline">Market Intelligence Pipeline</a></h2>
-  <p>Track Apple and Tesla against the S&P 500 ETF SPY with daily data and rolling metrics.</p>
-  <div class="tags"><span>Airflow</span><span>BigQuery</span><span>dbt</span><span>Plotly</span></div>
-  <footer><a href="https://github.com/hanshalili/Market-Intelligence-Data-Pipeline" aria-label="Market Intelligence Pipeline source on GitHub">Source <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></footer>
-  <details><summary>Design notes</summary><p>The pipeline archives API responses and uses SQL windows over trading days to calculate rolling comparisons.</p></details>
 </article>
 <article data-category="Applications">
   <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="3546342346476857"></svg></div>
