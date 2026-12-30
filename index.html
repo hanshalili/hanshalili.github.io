@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Hans Halili's portfolio of full-stack, applied AI, and data engineering projects.">
   <meta property="og:title" content="Hans Halili | Full-stack and AI projects">
-  <meta property="og:description" content="Explore Home Improvement Depot, StreamLake, Hemi, and SignalDeck.">
+  <meta property="og:description" content="Explore Hemi, Home Improvement Depot, StreamLake, and SignalDeck.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hanshalili.github.io/">
   <meta name="theme-color" content="#060807">
@@ -77,6 +77,15 @@ input{accent-color:var(--accent);vertical-align:middle}
 <header><h1>Projects <small aria-live="polite">6</small></h1>
 <div class="filters" role="group" aria-label="Filter projects" hidden><button aria-pressed="true">All</button><button aria-pressed="false">Applications</button><button aria-pressed="false">Applied AI</button><button aria-pressed="false">Data systems</button></div></header>
 <div class="grid">
+<article data-category="Applied AI">
+  <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="2343235435657678"></svg></div>
+  <div class="type"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2l2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6Z"/></svg>Applied AI</div>
+  <h2><a href="https://github.com/hanshalili/hemi">Hemi</a></h2>
+  <p>Listens to a group conversation, works out who said what, and writes a ready-made prompt for the AI you use.</p>
+  <div class="tags"><span>Python</span><span>JavaScript</span><span>Cloudflare</span></div>
+  <footer><a href="https://github.com/hanshalili/hemi" aria-label="Hemi source on GitHub">Source <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="accent" href="https://hemi.computer">Live app <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></footer>
+  <details><summary>Design notes</summary><p>Hemi names only people who agreed to give a voice sample. When it is not sure who spoke, it says so and does not guess.</p></details>
+</article>
 <article data-category="Applications">
   <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="1123344556677888"></svg></div>
   <div class="type"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 10l9-7 9 7v11H3ZM9 21v-7h6v7"/></svg>Applications</div>
@@ -94,15 +103,6 @@ input{accent-color:var(--accent);vertical-align:middle}
   <div class="tags"><span>Kafka</span><span>Flink</span><span>Iceberg</span><span>AWS</span></div>
   <footer><a href="https://github.com/hanshalili/StreamLake" aria-label="StreamLake source on GitHub">Source <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></footer>
   <details><summary>Design notes</summary><p>Flink uses event times and watermarks to group records into windows. Raw events, cleaned records, and aggregates are stored in separate tables on S3 for analysis with Athena.</p></details>
-</article>
-<article data-category="Applications">
-  <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="2343235435657678"></svg></div>
-  <div class="type"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 17l6-6 4 4 8-10m-6 0h6v6"/></svg>Applications</div>
-  <h2><a href="https://github.com/hanshalili/hemi">Hemi</a></h2>
-  <p>See how far Bitcoin is likely to move in the next 1 to 8 hours, checked against real prices.</p>
-  <div class="tags"><span>JavaScript</span><span>Node.js</span><span>Docker</span></div>
-  <footer><a href="https://github.com/hanshalili/hemi" aria-label="Hemi source on GitHub">Source <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="accent" href="https://hemi.go.altare.global/">Dashboard <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></footer>
-  <details><summary>Design notes</summary><p>Hemi predicts the size of a move, not its direction. On 2026 prices, its volatility error was 22% to 38% lower than repeating the last hour.</p></details>
 </article>
 <article data-category="Applied AI">
   <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="1232536852364321"></svg></div>
