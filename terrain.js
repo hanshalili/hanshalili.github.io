@@ -8,7 +8,6 @@
   const coverage = document.getElementById('water-coverage');
   const cells = 144;
   const columns = cells + 1;
-  const initialLevel = Number(level.defaultValue);
 
   function elevationAt(x, y) {
     const peak = (centerX, centerY, width) =>
@@ -46,7 +45,7 @@
       const y = Math.floor(index / columns) / cells;
       return {
         x: 600 + 565 * (x - y),
-        y: 355 + 161 * (x + y) - Math.max(waterline, elevation) * 3.42,
+        y: 365 + 161 * (x + y) - Math.max(waterline, elevation) * 3.42,
         elevation,
       };
     });
@@ -57,17 +56,17 @@
         const index = row * columns + column;
         const quad = [points[index], points[index + 1], points[index + columns + 1], points[index + columns]];
         const submerged = quad.every(point => point.elevation < waterline);
-        const light = Math.max(30, Math.min(98, 82
-          + (quad[1].elevation - quad[3].elevation) * 4 - quad[0].elevation * 0.14));
+        const light = Math.max(4, Math.min(45, 14
+          + (quad[1].elevation - quad[3].elevation) * 3 + quad[0].elevation * 0.08));
 
         context.beginPath();
         context.moveTo(quad[0].x, quad[0].y);
         for (const point of quad.slice(1)) context.lineTo(point.x, point.y);
         context.closePath();
-        context.fillStyle = submerged ? '#bbf2fb' : 'hsl(228, 100%, ' + light + '%)';
+        context.fillStyle = submerged ? '#04222e' : 'hsl(228, 90%, ' + light + '%)';
         context.fill();
         context.lineWidth = submerged ? 0.75 : 1.35;
-        context.strokeStyle = submerged ? '#6bbde9' : '#102fd0';
+        context.strokeStyle = submerged ? '#1b6f8f' : '#6f8dff';
         context.stroke();
       }
     }
@@ -78,16 +77,12 @@
     const waterline = Number(level.value);
     height.textContent = waterline + ' m';
     const submergedCount = grid.filter(elevation => elevation < waterline).length;
-    coverage.textContent = (100 * submergedCount / grid.length).toFixed(1) + '% below';
+    coverage.textContent = (100 * submergedCount / grid.length).toFixed(1) + '% under water';
     cancelAnimationFrame(pendingFrame);
     pendingFrame = requestAnimationFrame(() => paint(waterline));
   }
 
   level.addEventListener('input', update);
-  document.getElementById('terrain-reset').addEventListener('click', () => {
-    level.value = initialLevel;
-    update();
-  });
 
   document.getElementById('terrain-csv').addEventListener('click', () => {
     const waterline = Number(level.value);
@@ -103,7 +98,7 @@
     setTimeout(() => URL.revokeObjectURL(url), 2000);
   });
 
-  document.querySelector('.terrain-controls').hidden = false;
-  document.querySelector('.terrain-tools').hidden = false;
+  // The slider and the download need this script, so the page hides them until it runs.
+  for (const control of document.querySelectorAll('#terrain [hidden]')) control.hidden = false;
   update();
 })();

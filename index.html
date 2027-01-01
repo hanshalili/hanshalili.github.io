@@ -3,188 +3,138 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Hans Halili's portfolio of full-stack, applied AI, and data engineering projects.">
-  <meta property="og:title" content="Hans Halili | Full-stack and AI projects">
-  <meta property="og:description" content="Explore Hemi, Home Improvement Depot, StreamLake, and SignalDeck.">
+  <title>Hans Halili</title>
+  <meta name="description" content="Websites, data pipelines and AI tools by Hans Halili, with the code of each.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="Hans Halili">
+  <meta property="og:description" content="Websites, data pipelines and AI tools, with the code of each.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hanshalili.github.io/">
-  <meta name="theme-color" content="#060807">
-  <title>Hans Halili | Full-stack and AI projects</title>
+  <meta property="og:image" content="https://hanshalili.github.io/pictures/card.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://hanshalili.github.io/">
   <link rel="icon" type="image/svg+xml" href="hemi.svg">
+  <link rel="stylesheet" href="styles.css">
   <script src="terrain.js" defer></script>
-<style>
-*{box-sizing:border-box}[hidden]{display:none!important}
-:root{color-scheme:dark;--line:#242825;--accent:#78e59b}
-body{margin:0;background:#060807;color:#f3f6f4;font:15px/1.5 system-ui,sans-serif}
-main{max-width:1240px;margin:0 auto;padding:64px 4%;display:grid;grid-template-columns:205px minmax(0,1fr);gap:6%}
-a,button,summary{cursor:pointer;text-decoration:none;color:inherit;font:inherit}
-button{background:none;border:0;padding:0}
-a:hover,button:hover,summary:hover,.accent{color:var(--accent)}
-.avatar{width:88%;aspect-ratio:1;border-radius:50%;background:linear-gradient(150deg,#254732,#101712);display:grid;place-items:center;position:relative;overflow:hidden;font-weight:750;font-size:48px;border:2px solid var(--line)}
-.avatar img{position:absolute;width:100%;height:100%;object-fit:cover}
-strong{display:block;font-size:25px;letter-spacing:-.8px;margin-top:18px}
-.handle{color:#99a19b;font-size:17px}
-.bio{margin:12px 0 0}
-nav{display:flex;flex-direction:column;gap:10px;margin-top:26px}
-nav a{background:#181b19;border:1px solid #303631;border-radius:8px;text-align:center;padding:9px;font-size:14px;font-weight:600}
-nav a+a{background:transparent}
-header,.type,footer,.tags,.filters{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-header{justify-content:space-between;margin-bottom:26px}
-h1,h2{margin:0;letter-spacing:-.035em}
-h1{font-size:30px;display:flex;align-items:center;gap:12px}
-small{font:14px monospace;color:#bac3bd;background:#191d1a;border-radius:7px;padding:4px 8px}
-.filters{gap:3px}
-.filters button{font-size:13px;color:#b3bcb6;padding:7px 11px;border-radius:7px}
-.filters button[aria-pressed=true]{color:#98f2af;background:#11281a}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
-article,dialog{background:#0e110f;border:1px solid var(--line);border-radius:14px;padding:24px;position:relative}
-article:not([hidden]){display:flex;flex-direction:column}.tags{margin-top:auto}article:hover{border-color:#41574a}
-.type{font:11px ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.2px;color:#b6c2ba}
-.type svg{color:var(--accent)}
-.art{position:absolute;right:22px;top:17px;width:98px}
-.art rect{width:6px;height:6px;rx:1.2px}
-h2{font-size:clamp(19px,1.75vw,24px);margin-top:28px;line-height:1.2}
-p{color:#adb6b0;font-size:14px;margin:10px 0 17px;line-height:1.6}
-.tags{gap:6px}
-.tags span{font:12px monospace;padding:5px 8px;border-radius:6px;background:#191d1a;color:#c5cec7}
-footer{border-top:1px solid var(--line);padding-top:15px;margin-top:20px;font-size:13px;font-weight:600;gap:18px}
-details{font-size:12px;color:#adb6b0}
-summary{position:absolute;right:24px;bottom:25px}
-details p{margin-bottom:0;padding-bottom:28px}article:has(details[open]){align-self:start}
-dialog{width:min(680px,95%);color:inherit}
-dialog::backdrop{background:#000c}
-figure{margin:15px 0 0}
-canvas{width:100%;background:white;border-radius:8px}
-figure summary{position:static;font-size:15px;margin-top:12px}
-figure button,figure a{margin-right:16px;color:var(--accent)}
-input{accent-color:var(--accent);vertical-align:middle}
-@media(min-width:1100px){article>p{min-height:3.2em}}
-@media(max-width:1000px){main{display:block;padding:28px 4%}aside{display:flex;align-items:center;gap:16px;margin-bottom:32px}.avatar{width:74px;font-size:24px}strong,nav{margin:0}nav{margin-left:auto;flex-direction:row}nav a{padding:7px 14px}}
-@media(max-width:760px){.grid{grid-template-columns:1fr}article{padding:20px}summary{right:20px;bottom:21px}header{margin-bottom:16px}aside{flex-wrap:wrap;gap:12px;margin-bottom:22px}aside>div:nth-child(2){flex:1 1 65%}aside nav{margin-left:0}strong{font-size:21px}.avatar{width:56px}.handle{font-size:14px}nav{gap:5px}nav a{font-size:12px;padding:6px}h1{font-size:25px}.filters button{padding:7px;font-size:12px}.art{width:78px;right:18px}}
-@media(max-width:360px){article{padding:15px}article summary{right:15px;bottom:16px}.art{width:62px}.type{font-size:10px}}@media(max-width:410px){footer{gap:10px;font-size:12px}summary{font-size:11px}nav{margin:0}.tags span{font-size:11px}}
-@media (pointer:coarse){#water-level{min-height:44px}}
-</style>
 </head>
 <body>
+
+<header>
+  <h1>Hans Halili</h1>
+  <p>I build websites, data pipelines and AI tools in Irvine, California.</p>
+  <nav aria-label="Profiles">
+    <a href="https://github.com/hanshalili">GitHub</a>
+    <a href="https://www.linkedin.com/in/hanshalili/">LinkedIn</a>
+  </nav>
+</header>
+
 <main>
-<aside>
-  <div class="avatar" aria-hidden="true">HH<img src="https://avatars.githubusercontent.com/u/155017632?v=4" alt="" onerror="this.remove()"></div>
-  <div><strong>Hans Halili</strong><a class="handle" href="https://github.com/hanshalili">@hanshalili</a><p class="bio">I build websites, data pipelines and AI tools. Currently building the Home Improvement Depot website.</p><p class="bio">Irvine, California</p></div>
-  <nav><a href="https://github.com/hanshalili">GitHub <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><a href="https://www.linkedin.com/in/hanshalili/">LinkedIn <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></nav>
-</aside>
-<section id="projects">
-<header><h1>Projects <small aria-live="polite">6</small></h1>
-<div class="filters" role="group" aria-label="Filter projects" hidden><button aria-pressed="true">All</button><button aria-pressed="false">Applications</button><button aria-pressed="false">Applied AI</button><button aria-pressed="false">Data systems</button></div></header>
-<div class="grid">
-<article data-category="Applied AI">
-  <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="2343235435657678"></svg></div>
-  <div class="type"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2l2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6Z"/></svg>Applied AI</div>
-  <h2><a href="https://github.com/hanshalili/hemi">Hemi</a></h2>
-  <p>Listens to a group conversation, works out who said what, and writes a ready-made prompt for the AI you use.</p>
-  <div class="tags"><span>Python</span><span>JavaScript</span><span>Cloudflare</span></div>
-  <footer><a href="https://github.com/hanshalili/hemi" aria-label="Hemi source on GitHub">Source <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="accent" href="https://hemi.computer">Live app <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></footer>
-  <details><summary>Design notes</summary><p>Hemi names only people who agreed to give a voice sample. When it is not sure who spoke, it says so and does not guess.</p></details>
-</article>
-<article data-category="Applications">
-  <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="1123344556677888"></svg></div>
-  <div class="type"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 10l9-7 9 7v11H3ZM9 21v-7h6v7"/></svg>Applications</div>
-  <h2><a href="https://github.com/hanshalili/home-improvement-depot">Home Improvement Depot</a></h2>
-  <p>A live showroom website with 128 products, quote requests and a store dashboard.</p>
-  <div class="tags"><span>TypeScript</span><span>Next.js</span><span>Cloudflare</span></div>
-  <footer><a href="https://github.com/hanshalili/home-improvement-depot" aria-label="Home Improvement Depot source on GitHub">Source <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="accent" href="https://thehomeimprovementdepot.com">Live site <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></footer>
-  <details><summary>Design notes</summary><p>Customers send a cart as a quote request. The site encrypts their details, saves the request and emails the store, which follows up from its dashboard.</p></details>
-</article>
-<article data-category="Data systems">
-  <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="6665544332223344"></svg></div>
-  <div class="type"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M2 8l10-5 10 5-10 5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></svg>Data systems</div>
-  <h2><a href="https://github.com/hanshalili/StreamLake">StreamLake</a></h2>
-  <p>Stream simulated retail orders, payments and shipments into Iceberg tables for SQL analysis.</p>
-  <div class="tags"><span>Kafka</span><span>Flink</span><span>Iceberg</span><span>AWS</span></div>
-  <footer><a href="https://github.com/hanshalili/StreamLake" aria-label="StreamLake source on GitHub">Source <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></footer>
-  <details><summary>Design notes</summary><p>Flink uses event times and watermarks to group records into windows. Raw events, cleaned records, and aggregates are stored in separate tables on S3 for analysis with Athena.</p></details>
-</article>
-<article data-category="Applied AI">
-  <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="1232536852364321"></svg></div>
-  <div class="type"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2l2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6Z"/></svg>Applied AI</div>
-  <h2><a href="https://github.com/hanshalili/SignalDeck">SignalDeck</a></h2>
-  <p>Explore market data with a research agent that uses tools and returns structured analysis.</p>
-  <div class="tags"><span>Python</span><span>LangChain</span><span>Streamlit</span></div>
-  <footer><a href="https://github.com/hanshalili/SignalDeck" aria-label="SignalDeck source on GitHub">Source <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></footer>
-  <details><summary>Design notes</summary><p>Raw market data is archived before dbt builds tables for analysis. Structured LLM responses let the dashboard validate the output fields before displaying them.</p></details>
-</article>
-<article data-category="Applications">
-  <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="3546342346476857"></svg></div>
-  <div class="type"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M4 20v-7m8 7V4m8 16V9"/></svg>Applications</div>
-  <h2><a href="https://github.com/hanshalili/MarketIntel">MarketIntel</a></h2>
-  <p>Compare four tech stocks with VOO using cumulative returns and daily price charts.</p>
-  <div class="tags"><span>Python</span><span>BigQuery</span><span>Chart.js</span></div>
-  <footer><a href="https://github.com/hanshalili/MarketIntel" aria-label="MarketIntel source on GitHub">Source <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></footer>
-  
-</article>
-<article data-category="Applications">
-  <div class="art" aria-hidden="true"><svg viewBox="0 0 128 64" data-heights="1235654345786431"></svg></div>
-  <div class="type"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M2 20l8-16 5 10 3-5 5 11ZM7 10l3 2 3-2"/></svg>Applications</div>
-  <h2><a href="https://github.com/hanshalili/hanshalili.github.io/blob/main/terrain.js">Terrain Lab</a></h2>
-  <p>Adjust the water level on a simulated landscape and export its elevation grid.</p>
-  <div class="tags"><span>JavaScript</span><span>Canvas</span><span>CSV</span></div>
-  <footer><a href="https://github.com/hanshalili/hanshalili.github.io/blob/main/terrain.js" aria-label="Terrain Lab source on GitHub">Source <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a><button class="accent" id="launch">Open lab <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10L10 2M2 2H10V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button></footer>
-  
-</article>
-</div>
-</section>
+
+  <article class="large">
+    <a class="picture" href="https://hemi.computer" tabindex="-1">
+      <picture>
+        <source media="(max-width: 47.99rem)" srcset="pictures/hemi-phone.webp">
+        <img src="pictures/hemi.webp" alt="Hemi after a talk about whose turn it is to cook, with a summary and the next steps">
+      </picture>
+    </a>
+    <h2>Hemi</h2>
+    <div class="about">
+      <p>Press the microphone and talk, alone or with others. Hemi writes it down and hands back a summary, your next steps and a prompt for Claude or ChatGPT.</p>
+      <p>There is nothing to install and no account. Your sessions are saved only in your browser.</p>
+      <p class="tools">JavaScript, Python, Cloudflare Workers, Whisper and Gemma</p>
+    </div>
+    <p class="links">
+      <a href="https://hemi.computer">Try it at hemi.computer</a>
+      <a href="https://github.com/hanshalili/hemi" aria-label="Code of Hemi">Code</a>
+    </p>
+  </article>
+
+  <article class="large">
+    <a class="picture" href="https://thehomeimprovementdepot.com" tabindex="-1">
+      <picture>
+        <source media="(max-width: 47.99rem)" srcset="pictures/home-improvement-depot-phone.webp">
+        <img src="pictures/home-improvement-depot.webp" loading="lazy" alt="The store’s home page: a showroom kitchen with the words “A space to call your own”">
+      </picture>
+    </a>
+    <h2>Home Improvement Depot</h2>
+    <div class="about">
+      <p>The website of a home improvement showroom in El Centro, California. Customers browse the products, fill a cart and ask for a quote. The store answers from a private dashboard.</p>
+      <p>Customers’ details are encrypted before they are saved.</p>
+      <p class="tools">TypeScript, Next.js, React, SQLite and Cloudflare</p>
+    </div>
+    <p class="links">
+      <a href="https://thehomeimprovementdepot.com">Visit the store</a>
+      <a href="https://github.com/hanshalili/home-improvement-depot" aria-label="Code of Home Improvement Depot">Code</a>
+    </p>
+  </article>
+
+  <article>
+    <pre class="picture" role="img" aria-label="StreamLake’s report: how many messages arrived, and the sales of each region">1,627 messages, 1,613 of them valid
+
+Sales by region
+┌────────────────────────┬────────┬───────────────┬───────────────┐
+│         region         │ orders │     sales     │ average_order │
+│        varchar         │ int128 │ decimal(38,2) │    double     │
+├────────────────────────┼────────┼───────────────┼───────────────┤
+│ Europe                 │     84 │      15839.11 │        188.56 │
+│ Americas               │     90 │      15357.49 │        170.64 │
+│ Middle East and Africa │    100 │      12443.68 │        124.44 │
+│ Asia Pacific           │     88 │      11946.88 │        135.76 │
+└────────────────────────┴────────┴───────────────┴───────────────┘</pre>
+    <h2>StreamLake</h2>
+    <div class="about">
+      <p>Watches a made-up shop live. Every order, payment, shipment and return lands in a table within half a minute, and the sales per minute add themselves up.</p>
+      <p>On every change, a test kills a worker in the middle of its work and checks that nothing was lost or counted twice.</p>
+      <p class="tools">Kafka, Flink, Iceberg, Docker and Terraform</p>
+    </div>
+    <p class="links"><a href="https://github.com/hanshalili/StreamLake" aria-label="Code of StreamLake">Code</a></p>
+  </article>
+
+  <article>
+    <a class="picture" href="https://github.com/hanshalili/SignalDeck" tabindex="-1">
+      <img src="pictures/signaldeck.webp" loading="lazy" alt="SignalDeck’s dashboard with made-up sample data: five companies, each with its price, its signal and how sure it is">
+    </a>
+    <h2>SignalDeck</h2>
+    <div class="about">
+      <p>Collects prices, headlines, posts and company figures for a few stocks, turns them into a buy, hold or sell signal, and shows the reasons.</p>
+      <p>Fixed rules decide the signal. A language model only explains it and gives a second opinion.</p>
+      <p class="tools">Python, Streamlit, LangChain, Airflow and dbt</p>
+    </div>
+    <p class="links"><a href="https://github.com/hanshalili/SignalDeck" aria-label="Code of SignalDeck">Code</a></p>
+  </article>
+
+  <article>
+    <a class="picture" href="https://github.com/hanshalili/MarketIntel" tabindex="-1">
+      <img src="pictures/marketintel.webp" loading="lazy" alt="MarketIntel’s chart: the growth of NVIDIA, Apple, Alphabet, Tesla and an S&amp;P 500 fund since November 2025">
+    </a>
+    <h2>MarketIntel</h2>
+    <div class="about">
+      <p>Did four technology stocks beat the S&amp;P 500? MarketIntel collects their prices, works out the answer and draws it on one page.</p>
+      <p>The numbers are tested before the page is drawn. If one is wrong, yesterday’s page stays.</p>
+      <p class="tools">Python, dbt, Airflow and BigQuery</p>
+    </div>
+    <p class="links"><a href="https://github.com/hanshalili/MarketIntel" aria-label="Code of MarketIntel">Code</a></p>
+  </article>
+
+  <article id="terrain">
+    <canvas class="picture" id="terrain-map" width="1200" height="750" role="img" aria-label="A landscape of hills and valleys, with water up to the chosen level"></canvas>
+    <h2>Terrain Lab</h2>
+    <div class="about">
+      <p>Raise the water and watch the valleys fill. The landscape is a grid of 21,025 heights, worked out and drawn in your browser.</p>
+      <div class="water" hidden>
+        <label for="water-level">Water level</label>
+        <input type="range" id="water-level" min="0" max="100" value="18">
+        <output for="water-level"><span id="water-height"></span>, <span id="water-coverage"></span></output>
+      </div>
+      <p class="tools">JavaScript and Canvas</p>
+    </div>
+    <p class="links">
+      <button type="button" id="terrain-csv" hidden>Download the heights (CSV)</button>
+      <a href="https://github.com/hanshalili/hanshalili.github.io/blob/main/terrain.js" aria-label="Code of Terrain Lab">Code</a>
+    </p>
+  </article>
+
 </main>
-<dialog aria-label="Terrain Lab">
-<header><h2 style="margin:0">Terrain Lab</h2><form method="dialog"><button>Close</button></form></header>
-<figure class="terrain">
-        <canvas id="terrain-map" width="1200" height="730" role="img" aria-label="Wireframe mountain range at the selected water level">A wireframe surface of simulated hills and valleys.</canvas>
-        <figcaption>
-          <div class="terrain-controls" hidden>
-            <label for="water-level">Water level</label>
-            <input type="range" min="0" max="100" value="18" id="water-level">
-            <output class="terrain-reading" for="water-level">
-              <span id="water-height">18 m</span>
-              <span id="water-coverage"></span>
-            </output>
-          </div>
-          <details open>
-            <summary>Terrain Lab · How it works</summary>
-            <p>The slider changes the waterline over a simulated landscape. A grid of height samples estimates how much of the surface falls below that level, including isolated valleys.</p>
-            <div class="actions terrain-tools" hidden>
-              <button class="solid" type="button" id="terrain-reset">Reset</button>
-              <button class="plain-link" type="button" id="terrain-csv">Download grid (CSV)</button>
-              <a class="plain-link" href="terrain.js" download>Source</a>
-            </div>
-          </details>
-        </figcaption>
-      </figure>
-</dialog>
-<script>
-const filters = document.querySelector('.filters');
-filters.hidden = false;
-const cards = [...document.querySelectorAll('article')];
-filters.addEventListener('click', event => {
-  const selected = event.target.closest('button');
-  if (!selected) return;
-  for (const button of filters.children) button.setAttribute('aria-pressed', button === selected);
-  for (const card of cards) card.hidden = selected.textContent !== 'All' && selected.textContent !== card.dataset.category;
-  document.querySelector('small').textContent = cards.filter(card => !card.hidden).length;
-});
-if (location.hash === '#terrain') document.querySelector('dialog').showModal();
-document.querySelector('#launch').onclick = () => document.querySelector('dialog').showModal();
-// Decorative tile patterns, independent of GitHub activity.
-for (const svg of document.querySelectorAll('[data-heights]')) {
-  [...svg.dataset.heights].forEach((height,x) => {
-    for (let y=0;y<8;y++) {
-      const depth = Number(height)+y-8;
-      const tile = document.createElementNS(svg.namespaceURI,'rect');
-      tile.setAttribute('x',x*8);
-      tile.setAttribute('y',y*8);
-      tile.setAttribute('fill', depth<0?'#19221e':depth===0?'#70e697':depth===1?'#32a65d':depth<=3?'#18623a':'#103821');
-      svg.append(tile);
-    }
-  });
-}
-</script>
+
 </body>
 </html>
